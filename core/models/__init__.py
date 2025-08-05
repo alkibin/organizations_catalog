@@ -1,0 +1,4 @@
+from core.models.activities_model import ActivityModel
+from core.models.buildings_model import BuildingModel
+from core.models.organization_model import OrganizationModel
+from core.models.phone_number_model import PhoneNumberModel
