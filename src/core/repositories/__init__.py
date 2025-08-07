@@ -1,0 +1,3 @@
+from src.core.repositories.activities_repository import ActivityRepository
+from src.core.repositories.building_repository import BuildingRepository
+from src.core.repositories.organization_repository import OrganizationRepository
